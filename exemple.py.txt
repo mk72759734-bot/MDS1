@@ -1,0 +1,21 @@
+def calculatrice():
+    print("=== Calculatrice Python ===")
+    a = float(input("Entrez le premier nombre : "))
+    b = float(input("Entrez le second nombre : "))
+    op = input("Opération (+, -, *, /) : ")
+
+    if op == "+":
+        print("Résultat :", a + b)
+    elif op == "-":
+        print("Résultat :", a - b)
+    elif op == "*":
+        print("Résultat :", a * b)
+    elif op == "/":
+        if b != 0:
+            print("Résultat :", a / b)
+        else:
+            print("Erreur : division par zéro")
+    else:
+        print("Opération inconnue")
+
+calculatrice()
