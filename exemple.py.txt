@@ -19,3 +19,32 @@ def calculatrice():
         print("Opération inconnue")
 
 calculatrice()
+import math
+resultat = math.sqrt(16)
+print(resultat) # Affiche : 4.0
+# Programme Python pour additionner deux nombres avec validation
+
+def additionner(a, b):
+    """Retourne la somme de deux nombres."""
+    return a + b
+
+def main():
+    try:
+        # Demande des nombres à l'utilisateur
+        num1 = input("Entrez le premier nombre : ")
+        num2 = input("Entrez le deuxième nombre : ")
+
+        # Conversion en float pour gérer les entiers et les décimaux
+        num1 = float(num1)
+        num2 = float(num2)
+
+        # Calcul et affichage du résultat
+        resultat = additionner(num1, num2)
+        print(f"La somme de {num1} et {num2} est : {resultat}")
+
+    except ValueError:
+        # Gestion des erreurs si l'utilisateur entre autre chose qu'un nombre
+        print("Erreur : veuillez entrer uniquement des nombres valides.")
+
+if __name__ == "__main__":
+    main()
